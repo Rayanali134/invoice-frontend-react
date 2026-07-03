@@ -1,0 +1,199 @@
+.table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 600px;
+}
+
+table thead tr { background: #f8fafc; }
+
+table th {
+  padding: 11px 14px;
+  text-align: left;
+  font-weight: 600;
+  color: #64748b;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+table tbody tr:hover { background: #f8fafc; }
+
+.action-btns {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  font-family: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn-primary  { background: #7c3aed; color: white; }
+.btn-primary:hover { background: #6d28d9; }
+.btn-danger   { background: #ef4444; color: white; }
+.btn-danger:hover { background: #dc2626; }
+.btn-outline  {
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  color: #1e293b;
+}
+.btn-outline:hover { background: #f1f5f9; }
+.btn-sm { padding: 5px 10px; font-size: 12px; }
+
+/* ================================
+   SEARCH BAR
+================================ */
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.search-bar input {
+  padding: 9px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: inherit;
+  flex: 1;
+  min-width: 180px;
+  color: #1e293b;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+/* ================================
+   FILTER BAR
+================================ */
+.filter-bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: white;
+  color: #64748b;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.filter-btn:hover   { border-color: #7c3aed; color: #7c3aed; }
+.filter-btn.active  { background: #7c3aed; color: white; border-color: #7c3aed; }
+
+/* ================================
+   STATUS SELECT
+================================ */
+.status-select {
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.status-paid      { background: #dcfce7; color: #16a34a; }
+.status-pending   { background: #fef9c3; color: #a16207; }
+.status-overdue   { background: #fee2e2; color: #dc2626; }
+.status-cancelled { background: #f1f5f9; color: #64748b; }
+
+/* ================================
+   ALERTS
+================================ */
+.form-alert {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #dc2626;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.form-alert-success {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #16a34a;
+}
+
+.form-alert-info {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+}
+
+/* ================================
+   EMPTY / LOADING
+================================ */
+.empty-state {
+  text-align: center;
+  padding: 50px 20px;
+  color: #94a3b8;
+}
+
+.empty-state p { margin-bottom: 15px; font-size: 15px; }
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #64748b;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  table { min-width: 500px; }
+
+  table th, table td {
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+
+  .action-btns { gap: 4px; }
+  .btn-sm { padding: 4px 8px; font-size: 11px; }
+}

@@ -1,0 +1,396 @@
+/* ================================
+   AUTH PAGES - Dark Theme
+================================ */
+
+/* Poora page dark background */
+.auth-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #1a1a2e;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Inner card - image left + form right */
+.auth-wrapper > div:first-child,
+.auth-left,
+.auth-right {
+  border-radius: 16px;
+}
+
+/* ================================
+   LEFT SIDE - Image Panel
+================================ */
+.auth-left {
+  width: 340px;
+  min-height: 520px;
+  background: linear-gradient(160deg, #2d1b69 0%, #11998e 100%);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background image effect */
+.auth-left::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80') center/cover no-repeat;
+  opacity: 0.35;
+  border-radius: 16px;
+}
+
+/* Content upar image ke */
+.auth-left-top,
+.auth-left-bottom {
+  position: relative;
+  z-index: 1;
+}
+
+/* Top - logo aur back button */
+.auth-left-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.auth-logo {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.back-btn {
+  color: white;
+  font-size: 13px;
+  background: rgba(255,255,255,0.15);
+  padding: 6px 14px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+  transition: background 0.2s;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+/* Bottom - heading aur dots */
+.auth-left-bottom h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+/* Slider dots */
+.auth-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.auth-dots span {
+  width: 28px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255,255,255,0.35);
+}
+
+.auth-dots span.active {
+  background: white;
+}
+
+/* ================================
+   RIGHT SIDE - Form
+================================ */
+.auth-right {
+  flex: 1;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 40px;
+}
+
+.auth-form-box {
+  width: 100%;
+}
+
+/* Heading */
+.auth-form-box h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+/* Subtitle */
+.auth-form-box > p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 28px;
+}
+
+.auth-form-box > p a {
+  color: #a78bfa;
+  font-weight: 500;
+}
+
+/* Error alert */
+.auth-alert {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #f87171;
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* ================================
+   Input Fields
+================================ */
+.auth-input-group {
+  margin-bottom: 14px;
+  position: relative;
+}
+
+.auth-input-group input {
+  width: 100%;
+  padding: 13px 16px;
+  background: #2d2d44;
+  border: 1px solid #3d3d5c;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border 0.2s;
+}
+
+.auth-input-group input::placeholder {
+  color: #6b7280;
+}
+
+.auth-input-group input:focus {
+  outline: none;
+  border-color: #7c3aed;
+  background: #333352;
+}
+
+/* Password field eye icon */
+.password-group input {
+  padding-right: 44px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 16px;
+  color: #6b7280;
+  user-select: none;
+}
+
+/* ================================
+   Checkbox
+================================ */
+.auth-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+
+.auth-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #7c3aed;
+  cursor: pointer;
+}
+
+.auth-checkbox label {
+  font-size: 13px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.link-text {
+  color: #a78bfa;
+}
+
+/* Forgot password */
+.auth-forgot {
+  text-align: right;
+  margin-bottom: 20px;
+  margin-top: -6px;
+}
+
+.auth-forgot a {
+  font-size: 13px;
+  color: #a78bfa;
+}
+
+/* ================================
+   Submit Button
+================================ */
+.auth-btn {
+  width: 100%;
+  padding: 13px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.auth-btn:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ================================
+   Divider
+================================ */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  margin: 22px 0;
+  gap: 12px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #3d3d5c;
+}
+
+.auth-divider span {
+  font-size: 13px;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+/* ================================
+   Social Buttons
+================================ */
+.social-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px;
+  background: #2d2d44;
+  border: 1px solid #3d3d5c;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.social-btn:hover {
+  background: #333352;
+}
+
+/* ================================
+   Responsive
+================================ */
+@media (max-width: 700px) {
+  .auth-wrapper {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .auth-left {
+    width: 100%;
+    min-height: 180px;
+  }
+
+  .auth-right {
+    padding: 20px 10px;
+  }
+}
+
+
+/* Forgot Password Success Box */
+.forgot-success-box {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.forgot-success-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.forgot-success-box h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.forgot-success-box p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 0;
+}
+
+.social-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.google-btn {
+  width: 100%;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border-color: #4285f4;
+}
+
+.google-btn:hover:not(:disabled) {
+  background: #3a3a55;
+  border-color: #4285f4;
+}
+
+.google-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.apple-btn {
+  width: 100%;
+  justify-content: center;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
